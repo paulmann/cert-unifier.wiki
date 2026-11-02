@@ -1,0 +1,1 @@
+MIT License · [Repository](https://github.com/paulmann/cert-unifier) · [Releases](https://github.com/paulmann/cert-unifier/releases) · [Issues](https://github.com/paulmann/cert-unifier/issues)
