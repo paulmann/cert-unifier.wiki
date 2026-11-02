@@ -1,1 +1,2 @@
-MIT License · [Repository](https://github.com/paulmann/cert-unifier) · [Releases](https://github.com/paulmann/cert-unifier/releases) · [Issues](https://github.com/paulmann/cert-unifier/issues)
+---
+*[repository](https://github.com/paulmann/cert-unifier) · [releases](https://github.com/paulmann/cert-unifier/releases) · MIT License — https://github.com/paulmann/cert-unifier*
